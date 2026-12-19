@@ -8,7 +8,7 @@ buildscript {
 
 plugins {
     id("kotlin-conventions")
-    id("org.jetbrains.kotlinx.binary-compatibility-validator") version "0.13.2"
+    id("org.jetbrains.kotlinx.binary-compatibility-validator") version "0.18.2"
     id("de.itemis.mps.gradle.launcher")
     id("com.specificlanguages.mps.artifact-transforms")
 }
