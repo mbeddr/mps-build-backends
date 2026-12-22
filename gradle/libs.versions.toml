@@ -1,15 +1,15 @@
 [versions]
-artifact-transforms-plugin = "1.0.0"
-commons-io = "2.13.0"
-commons-io-buildscript = "2.19.0"
-guava = "33.4.0-jre"
-junit-jupiter = "5.10.0"
-junit-platform = "1.10.0"
-kotlin = "2.1.20"
+artifact-transforms-plugin = "1.1.0"
+commons-io = "2.22.0"
+commons-io-buildscript = "2.22.0"
+guava = "33.7.2-jre"
+junit-jupiter = "5.14.5"
+junit-platform = "1.14.5"
+kotlin = "2.3.21"
 kotlin-argparser = "2.0.7"
 mockito = "4.11.0"
 mps = "2024.3.1"
-xmlunit = "2.6.+"
+xmlunit = "2.14.+"
 
 [libraries]
 artifact-transforms-gradle-plugin = { module = "com.specificlanguages.mps.artifact-transforms:com.specificlanguages.mps.artifact-transforms.gradle.plugin", version.ref = "artifact-transforms-plugin" }
